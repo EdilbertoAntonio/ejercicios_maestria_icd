@@ -16,7 +16,7 @@ Ahora expondré brevemente 2 modelos que nos servirán como base para entender y
 ## Proceso aleatorio puro (ruido)
 Es un proceso estocástico tales que sus variables son independientes e idénticamente distribuidas (i.i.d.), representado por $\{Z_t : t \in \mathbb{Z}\}$, tiene Media constante: $E(Z_t) = \mu$ (frecuentemente $\mu = 0$), Varianza constante: $\text{Var}(Z_t) = \sigma^2$, Sin correlación temporal: $\text{Cov}(Z_s, Z_t) = 0$ y $\rho(Z_s, Z_t) = 0$ para $s \neq t$   
 Por lo tanto aquí su pasado no nos dice nada de su futuro, es decir, impredecible.
-En la exposición usaremos el termino ruido blanco como un proceso aleatorio puro, que tendrá media 0 y varianza $\sigma_^2$
+En la exposición usaremos el termino ruido blanco como un proceso aleatorio puro, que tendrá media 0 y varianza $\sigma^2$
 
 ## Caminata aleatoria
 Teniendo un proceso aleatorio puro tal que, $\{Z_t : t \in \mathbb{Z}\}$ con media $\mu$ y varianza $\sigma^2$, una caminata aleatoria se forma a través de la acumulación de ${Z_t}$, es decir, que es un proceso estocástico $\{X_t : t \geq 0\}$ si inicia en $X_0 = x_0$, de tal manera que se puede expresar como: $X_t = X_{t-1} + Z_t$ (para $t = 1, 2, \dots$), tiene Media: $E(X_t) = x_0 + \mu t$ y una Varianza: $\text{Var}(X_t) = \sigma^2 t$, además su $\text{Cov}(X_s, X_t) \neq 0$ y $\rho(X_s, X_t) \neq 0$ para $s \neq t$ .
